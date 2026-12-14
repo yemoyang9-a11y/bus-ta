@@ -7,7 +7,7 @@ services:
     runtime: node
     plan: free
     region: singapore
-    branch: claude/nice-archimedes-iv7iu0
+    branch: main
     rootDir: .
     buildCommand: corepack enable && pnpm install --frozen-lockfile --prod=false && pnpm --filter @bus-ta/server build
     startCommand: pnpm --filter @bus-ta/server start
