@@ -19,6 +19,10 @@
 - **자동 하차벨:** BLE로 버스 쪽 ESP32에 `STOP_REQUEST`를 보내 LED와 부저를 울립니다.
 - **환승 여정:** `ROUTE_SEARCH_SCOPE=MULTIMODAL`이면 버스 환승과 버스·지하철 혼합 경로도 구간별로 안내합니다. 지하철 단독 경로와 지하철 실시간 추적은 지원하지 않습니다.
 
+## 시연 영상
+
+[![시연 영상](https://img.youtube.com/vi/QaDnDuMfQUE/maxresdefault.jpg)](https://www.youtube.com/watch?v=QaDnDuMfQUE)
+
 ## 전체 흐름
 
 ```text
