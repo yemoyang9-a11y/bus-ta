@@ -6,7 +6,6 @@
 
 현재 작업을 이어받는 세션은 프로젝트 일반 문서보다 먼저 아래 continuation 문서를 읽는다.
 
-- `personal-notes/CODEX_HANDOFF.md`
 - `.agent-loop/DIRECTOR.md`
 - `.agent-loop/CURRENT_TASK.md`
 
